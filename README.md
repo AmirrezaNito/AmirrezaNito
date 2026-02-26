@@ -1,3 +1,7 @@
+
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00BFFF,100:0A192F&height=200&section=header&text=Amirreza%20Nito&fontSize=40&fontColor=ffffff&animation=fadeIn" />
+</p>
 <h1 align="center">Hi 👋, I'm Amirreza</h1>
 
 <p align="center">
@@ -86,10 +90,32 @@
 
 ---
 
+### 🏆 Achievements & Competitions
+
+<table align="center" style="border-collapse: collapse; text-align: left;">
+<tr>
+<td>🎖️</td>
+<td><b>Iran Open National Competition</b></td>
+<td>First Place - Invention League</td>
+</tr>
+<tr>
+<td>🥈</td>
+<td><b>Fira National Tournament</b></td>
+<td>Second Place - Sumo League</td>
+</tr>
+<tr>
+<td>🤖</td>
+<td><b>National Kharazmi Competition</b></td>
+<td>First Place - Intelligent Talking Robot</td>
+</tr>
+</table>
+
+---
+
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=amirrezanito&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=AmirrezaNito&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=amirrezanito&theme=tokyonight&hide_border=true" height="165"/>
 </p>
 
@@ -101,6 +127,8 @@
 
 ### 🐍 Contribution Graph
 
+
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
 </p>
@@ -109,4 +137,30 @@
 
 <p align="center">
   <i>"Smart hardware. Clean code. Future-ready systems."</i>
+</p>
+
+
+<p align="right">
+<img src="https://media.giphy.com/media/3o7TKtnuHOHHUjR38Y/giphy.gif" width="140"/>
+</p>
+
+<p align="center">
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=14&duration=4000&pause=1000&color=00FF00&center=true&vCenter=true&width=600&lines=Initializing+Neural+Systems...;Loading+Embedded+Modules...;System+Online..." />
+</p>
+
+<p align="center">
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=14&duration=4000&pause=1000&color=00FFAA&center=true&vCenter=true&width=500&lines=AI+Core:+ONLINE;Embedded+Systems:+ACTIVE;Robotics+Module:+RUNNING;Status:+OPERATIONAL" />
+</p>
+
+
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3"/>
+</p>
+
+
+<p align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=amirrezanito&theme=tokyonight"/>
+</p>
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,100:00BFFF&height=120&section=footer"/>
 </p>
